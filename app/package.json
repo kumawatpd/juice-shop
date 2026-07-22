@@ -28,7 +28,7 @@
     "underscore": "~1.8"
   },
   "devDependencies": {
-    "angular-mocks": "~1.6.9",
+    "angular-mocks": "^1.8.3",
     "angular-socket.io-mock": "~1.2"
   }
 }
